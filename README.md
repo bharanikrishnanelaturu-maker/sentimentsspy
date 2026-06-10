@@ -1,0 +1,2 @@
+# sentimentsspy
+with TextBlob 
